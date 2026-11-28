@@ -1,2 +1,2 @@
-# Fluorix
+# fluorix
 Juego sobre Inmunofluorescencia 
